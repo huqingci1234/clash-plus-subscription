@@ -1,0 +1,68 @@
+name: Update Clash subscription
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */3 * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "output/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: subscription-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Download latest Mihomo core
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, urllib.request
+          api = "https://api.github.com/repos/MetaCubeX/mihomo/releases/latest"
+          req = urllib.request.Request(api, headers={"User-Agent": "clash-plus-subscription"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              release = json.load(r)
+          asset = next((a for a in release.get("assets", []) if a["name"].endswith(".gz") and "linux-amd64-compatible-" in a["name"]), None)
+          if asset is None:
+              raise SystemExit("No compatible Linux amd64 Mihomo release asset found")
+          print("Downloading", asset["name"])
+          urllib.request.urlretrieve(asset["browser_download_url"], "mihomo.gz")
+          PY
+          gzip -d mihomo.gz
+          chmod +x mihomo
+          echo "$GITHUB_WORKSPACE" >> "$GITHUB_PATH"
+      - name: Fetch, test and build subscription
+        env:
+          MIHOMO_BIN: ${{ github.workspace }}/mihomo
+          MAX_DELAY_MS: "5000"
+          TEST_TIMEOUT_MS: "8000"
+          TEST_WORKERS: "20"
+        run: python scripts/build.py
+      - name: Publish stable subscription
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/config.yaml output/status.json
+          if git diff --cached --quiet; then
+            echo "Subscription unchanged."
+            exit 0
+          fi
+          git commit -m "chore: refresh healthy Clash nodes"
+          git push
