@@ -65,4 +65,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: refresh healthy Clash nodes"
+          git pull --rebase origin main
           git push
