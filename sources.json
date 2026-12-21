@@ -1,0 +1,26 @@
+[
+  {
+    "name": "海湾每日节点",
+    "repo": "haiwanai/free-nodes",
+    "path": "sub.yaml",
+    "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml"
+  },
+  {
+    "name": "FreeNodes 14天聚合",
+    "repo": "Barabama/FreeNodes",
+    "path": "nodes/merged.yaml",
+    "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml"
+  },
+  {
+    "name": "V2RayDog 节点",
+    "repo": "v2raydog-node/free-nodes",
+    "path": "clash.yaml",
+    "url": "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml"
+  },
+  {
+    "name": "Jifeng 自动聚合",
+    "repo": "jifeng250/free-nodes",
+    "path": "clash.yaml",
+    "url": "https://raw.githubusercontent.com/jifeng250/free-nodes/main/clash.yaml"
+  }
+]
