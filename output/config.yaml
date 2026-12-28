@@ -4,9 +4,30 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- name: 🇯🇵 日本 01
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 04
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇯🇵 日本 06
   type: ss
   server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 09
+  type: ss
+  server: 47.74.18.249
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -106,6 +127,13 @@ proxies:
   type: ss
   server: 8.216.15.30
   port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 12
+  type: ss
+  server: 8.216.7.10
+  port: 6666
   cipher: aes-256-gcm
   password: '123456'
   udp: true
@@ -476,6 +504,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇯🇵 日本 14
+  type: ss
+  server: 8.211.130.59
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇩🇪 德国 08
   type: ss
   server: 152.233.20.235
@@ -578,6 +613,13 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
+- name: 🇯🇵 日本 15
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇪🇸 西班牙 03
   type: ss
   server: 93.177.115.45
@@ -781,6 +823,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇳🇱 荷兰 08
+  type: ss
+  server: 156.67.120.205
+  port: 51628
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  udp: true
 - name: 🇮🇹 意大利 06
   type: ss
   server: 202.50.253.90
@@ -950,17 +999,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: YxcLKKJQXxQYojaF
   udp: true
-- name: 🇦🇪 阿联酋 02
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇫🇷 法国 07
   type: ss
   server: 178.92.58.36
@@ -1123,92 +1161,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇭🇰 香港_01 - v2raydog.com
-  server: 103.238.227.211
-  port: 21004
-  type: vless
-  udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: 2f34703f16523c80
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰_01 - v2raydog.com
-  server: 138.16.160.132
-  port: 443
-  type: vless
-  udp: true
-  uuid: Fluffy_VPN-IrUwcGXw
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-    short-id: ''
-  servername: ya.ru
-  client-fingerprint: chrome
-- name: 🇩🇪 德国_02 - v2raydog.com
-  server: 37.120.188.7
-  port: 443
-  type: vless
-  udp: true
-  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 37.120.188.7
-- name: 🇩🇪 德国_05 - v2raydog.com
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇺🇸 美国_01 - v2raydog.com
-  server: 38.180.90.30
-  port: 443
-  type: vless
-  udp: true
-  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
-    short-id: 1f0edd3675488f96
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国_07 - v2raydog.com
-  server: 46.28.65.25
-  port: 443
-  type: vless
-  udp: true
-  uuid: ec1195e3-3dba-455b-b289-87c54b105c73
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pp79bTIQXSXzBRV2xisOMCq_XABcnbcJHPve3sPdHww
-    short-id: bcc73a37f53824d1
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 - name: 🇸🇪 瑞典_01 - v2raydog.com
   server: 196.196.148.227
   port: 443
@@ -1223,23 +1175,8 @@ proxies:
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰_01 - v2raydog.com
-  server: 164.5.225.111
-  port: 443
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇩🇪 德国_06 - v2raydog.com
-  server: 64.204.147.25
+- name: 🇨🇭 瑞士_01 - v2raydog.com
+  server: 178.83.209.160
   port: 52014
   type: vless
   udp: true
@@ -1253,7 +1190,22 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇧🇷 巴西_02 - v2raydog.com
+- name: 🇩🇪 德国_05 - v2raydog.com
+  server: 151.242.31.70
+  port: 52014
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 巴西_03 - v2raydog.com
   server: 151.244.213.9
   port: 19999
   type: ss
@@ -1647,6 +1599,35 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: vless
+  name: 🇨🇦CA加拿大丨yoyapai.com (14)
+  server: 104.21.70.21
+  port: 8080
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  udp: true
+  tls: false
+  servername: xstack.mahanfixe.workers.dev
+  sni: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+- type: vless
+  name: ❓未知丨yoyapai.com (59)
+  server: 104.17.136.102
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rezanoori4295.pages.dev
+- type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
   port: 443
@@ -1660,6 +1641,22 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
+- type: vless
+  name: ❓未知丨yoyapai.com (62)
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  udp: true
+  tls: true
+  servername: edge.yzkvm.top
+  sni: edge.yzkvm.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge.yzkvm.top
 - type: ss
   name: 🇯🇵JP日本丨yoyapai.com (4)
   server: 47.91.15.175
@@ -1695,6 +1692,22 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- type: vless
+  name: US美国(mibei77.com 米贝节点分享) (2)
+  server: help1.digikala-aparat-zula.com
+  port: 443
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  udp: true
+  tls: true
+  servername: wallweb8.pages.dev
+  sni: wallweb8.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
 - type: ss
   name: US美国(mibei77.com 米贝节点分享) (3)
   server: 158.173.4.209
@@ -2067,6 +2080,22 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- type: trojan
+  name: US美国(mibei77.com 米贝节点分享) (39)
+  server: 108.62.160.192
+  port: 8443
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  udp: true
+  tls: true
+  servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - type: vless
   name: US美国(mibei77.com 米贝节点分享) (40)
   server: 40.27.216.43
@@ -2960,6 +2989,22 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  name: US美国(mibei77.com 米贝节点分享) (145)
+  server: saas.sin.fan
+  port: 443
+  uuid: d37de7be-856f-42f4-878c-2690d6a1de89
+  udp: true
+  tls: true
+  servername: 21646cee.kendo.ccwu.cc
+  sni: 21646cee.kendo.ccwu.cc
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 21646cee.kendo.ccwu.cc
 - type: vmess
   name: US美国(mibei77.com 米贝节点分享) (146)
   server: 173.232.182.35
@@ -3512,6 +3557,25 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_859|2.9MB/s|M003-260806 [008c06737cd7]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: saas.sin.fan
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp18.1145678.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: vp18.1145678.xyz
 - name: 🇺🇸US_350|1.5MB/s|A004-260618 [00e116be2b62]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3575,6 +3639,26 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_71|2.6MB/s|M003-260806 [01a252059459]
+  client-fingerprint: firefox
+  encryption: none
+  network: ws
+  port: 443
+  server: 8.6.112.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 68a0181c-8264-4e10-bccc-a4771036ad44
+  ws-opts:
+    headers:
+      Host: worker3.fonep7558.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/36.0.1985.125 Safari/537.36
+    path: /FVY1GD1e5FxKmN08
+  xudp: true
+  packet-encoding: xudp
+  servername: worker3.fonep7558.workers.dev
 - name: 🇺🇸US_437|1010KB/s|A004-260618 [01ac6b2bbb42]
   alterId: 0
   cipher: auto
@@ -3590,6 +3674,44 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_2036|1.3MB/s|M003-260806 [01bb23c2130e]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 103.11.76.45
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v9-eim.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.102 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: v9-eim.pages.dev
+- name: 🇺🇸US_1084|3.0MB/s|B004-260618 [01c18f5b937e]
+  client-fingerprint: chrome
+  network: ws
+  port: 2096
+  server: 172.67.251.210
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
 - name: 🇺🇸US_809|2.0MB/s|A001-260618 [01c3511665c7]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3622,6 +3744,25 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_2041|1.2MB/s|M003-260806 [026fd9fae7dd]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.87 Safari/537.36
+    path: /138.2.74.219-28616
+  xudp: true
+  packet-encoding: xudp
+  servername: nautica-cff.kloningstrife002.workers.dev
 - name: 🇺🇸US_479|1.4MB/s|A001-260618 [0293b2a0d0bb]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3659,6 +3800,48 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_382|1.1MB/s|M003-260806 [0384b42ef5f7]
+  alpn:
+  - http/1.1
+  encryption: none
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
+  ws-opts:
+    headers:
+      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/35.0.1916.153 Safari/537.36
+    path: /0df6c30383d404f8
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
+- name: 🇺🇸US_1776|2.7MB/s|M003-260806 [0403db6401d7]
+  client-fingerprint: chrome
+  network: ws
+  port: 2096
+  server: 172.64.152.9
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
 - name: 🇳🇱NL_22|581KB/s|A003-260618 [041f865582a1]
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -3682,6 +3865,25 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_328|2.1MB/s|B006-260618 [044f458dfe96]
+  client-fingerprint: firefox
+  network: ws
+  port: 443
+  server: 185.18.250.2
+  sub_tag: B006-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1058c340-5e14-45ff-bd10-ebd64a225be2
+  ws-opts:
+    headers:
+      Host: worker3.nojisoj4574.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/39.0.2171.95 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: worker3.nojisoj4574.workers.dev
 - name: 🇺🇸US_1275|581KB/s|A004-260618 [0470e6e0e417]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3690,6 +3892,25 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_1233|725KB/s|M003-260806 [04867f16686f]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.24.30.89
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+  ws-opts:
+    headers:
+      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.110 Safari/537.36
+    path: /fp=chrome
+  xudp: true
+  packet-encoding: xudp
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
 - name: 🇺🇸US_1907|547KB/s|A004-260618 [04b1f1917ec1]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3721,6 +3942,25 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_240|749KB/s|M003-260806 [04dd21120dd8]
+  client-fingerprint: chrome
+  network: ws
+  port: 2053
+  server: 104.19.57.218
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  ws-opts:
+    headers:
+      Host: go.iranfree.de5.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/49.0.2623.112 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: go.iranfree.de5.net
 - name: 🇳🇱NL_61|541KB/s|B006-260618 [04f66f6f0a28]
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -3737,6 +3977,64 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- name: 🇺🇸US_123|1.6MB/s|M003-260806 [05350458b5ba]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 185.18.250.2
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: af3631e1-b5ca-430c-8d1c-bf6ea25041f4
+  ws-opts:
+    headers:
+      Host: worker3.fotatoc62553.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/63.0.3239.132 Safari/537.36
+    path: /zswehufy9lc7zgdp
+  xudp: true
+  packet-encoding: xudp
+  servername: worker3.fotatoc62553.workers.dev
+- name: 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: 104.26.5.57
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: B004-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.101 Safari/537.36
+    path: /tr
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- name: 🇺🇸US_230|595KB/s|M003-260806 [054e4112a3e4]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.21.54.6
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
+  ws-opts:
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.76 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xtdp.akaram-5624-cba.workers.dev
 - name: 🇺🇸US_1874|2.2MB/s|A004-260618 [0581ba6a5f14]
   alterId: 0
   cipher: auto
@@ -3767,6 +4065,25 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_1220|988KB/s|M003-260806 [05d1fdf82a54]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 141.98.41.20
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /picture/lessons
+  xudp: true
+  packet-encoding: xudp
+  servername: v1n3.11676767.xyz
 - name: 🇩🇪DE_79|570KB/s|C001-260618 [05fb7f1a9604]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3930,6 +4247,44 @@ proxies:
   sub_tag: C001-260618
   type: ss
   udp: true
+- name: 🇺🇸US_396|864KB/s|M003-260806 [07eb8d13d94c]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.21.1.78
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
+  ws-opts:
+    headers:
+      Host: ld.235231.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/54.0.2840.99 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: ld.235231.xyz
+- name: 🇺🇸US_659|1.0MB/s|B004-260618 [07f224671d06]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 172.66.47.56
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+  ws-opts:
+    headers:
+      Host: k9-85j.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: k9-85j.pages.dev
 - name: 🇬🇧GB_45|538KB/s|B007-260618 [081b8a918f6f]
   alterId: '0'
   cipher: auto
@@ -3945,6 +4300,27 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_124|1.2MB/s|M003-260806 [083baa29c43f]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: medium.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    headers:
+      Host: rayan-007.maxima.dpdns.org
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: rayan-007.maxima.dpdns.org
 - name: 🇺🇸US_810|984KB/s|A001-260618 [0848789192c8]
   alterId: 0
   cipher: auto
@@ -4220,6 +4596,15 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
+- name: 🇲🇽MX_2|753KB/s|K001-260618 [0b122abd97a1]
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: UBXich0K
+  udp: true
 - name: 🇺🇸US_1904|1.8MB/s|A004-260618 [0b2d8ca3a7a8]
   alterId: 0
   cipher: auto
@@ -4346,6 +4731,26 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
+- name: 🇺🇸US_256|2.2MB/s|B007-260618 [0c067fe23766]
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 154.197.64.252
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f3d27a0-df9a-468d-9889-5dcdcccea6f3
+  ws-opts:
+    headers:
+      Host: worker3.daticah6555.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/41.0.2228.0 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: worker3.daticah6555.workers.dev
 - name: 🇨🇦CA_127|1.1MB/s|A004-260618 [0c3d328a17a7]
   alterId: 0
   cipher: auto
@@ -4385,6 +4790,25 @@ proxies:
   type: socks5
   username: JzufiJ62
   udp: true
+- name: 🇺🇸US_1777|3.0MB/s|M003-260806 [0ca7fe134118]
+  client-fingerprint: chrome
+  network: ws
+  port: 8443
+  server: 104.16.250.250
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
+  ws-opts:
+    headers:
+      Host: worker3.hemip3575.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: worker3.hemip3575.workers.dev
 - name: 🇺🇸US_172|521KB/s|A004-260618 [0ccf6aebe480]
   cipher: aes-256-gcm
   password: pKEW8JPByTVTLtM
@@ -4393,6 +4817,25 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_117|1.6MB/s|M003-260806 [0cf9bab2ece2]
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: 162.159.130.234
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp25.1145678.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /comics/ads/threadfp=chrome
+  xudp: true
+  packet-encoding: xudp
+  servername: vp25.1145678.xyz
 - name: 🇺🇸US_364|1.2MB/s|A004-260618 [0cfb14e9665f]
   alterId: 0
   cipher: auto
@@ -4416,6 +4859,25 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_125|876KB/s|M003-260806 [0d2c57667601]
+  encryption: none
+  network: ws
+  port: 443
+  server: 104.16.253.248
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
+  ws-opts:
+    headers:
+      Host: dkt9xnol9qmo.k67412042.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /stream/NV_CORE/83cadaa213c5
+  xudp: true
+  packet-encoding: xudp
+  servername: dkt9xnol9qmo.k67412042.workers.dev
 - name: 🇺🇸US_1336|897KB/s|A004-260618 [0d4690ace859]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -4424,13 +4886,116 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_65|843KB/s|B004-260618 [0d54a2e59352]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 172.64.145.94
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  ws-opts:
+    headers:
+      Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/36.0.1985.125 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+- name: 🇺🇸US_537|1.3MB/s|A004-260618 [0d782e1241e2]
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 1270
+  server: 68.67.199.89
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: 🇺🇸US_1242|3.2MB/s|M003-260806 [0da64cb98038]
+  client-fingerprint: chrome
+  network: ws
+  port: 2096
+  server: 104.19.17.55
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  ws-opts:
+    headers:
+      Host: 1-5l3.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.112 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: 1-5l3.pages.dev
+- name: 🇺🇸US_1626|5.0MB/s|A004-260618 [0e0b61fd009b]
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 45.43.206.150
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: 🇺🇸US_1838|2.1MB/s|M003-260806 [0e0e67878f74]
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  sub_tag: M003-260806
+  type: vless
+  udp: true
+  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
+  ws-opts:
+    headers:
+      Host: worker3.cipek2755.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+- name: 🇺🇸US_1733|1.1MB/s|M003-260806 [0e210d0a406a]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.110.1.100
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🇫🇷FR_18|579KB/s|F003-260618 [0e321673d318]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.121
+  sub_tag: F003-260618
+  type: ss
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动测速
   - DIRECT
+  - 🇯🇵 日本 01
+  - 🇯🇵 日本 04
   - 🇯🇵 日本 06
+  - 🇯🇵 日本 09
   - 🇦🇺 澳大利亚 01
   - 🇸🇬 新加坡 01
   - 🇸🇬 新加坡 02
@@ -4445,6 +5010,7 @@ proxy-groups:
   - 🇺🇸 美国 06
   - 🇺🇸 美国 07
   - 🇯🇵 日本 11
+  - 🇯🇵 日本 12
   - 🇺🇸 美国 08
   - 🇨🇦 加拿大 02
   - 🇬🇧 英国 01
@@ -4497,6 +5063,7 @@ proxy-groups:
   - 🇲🇾 马来西亚 01
   - 🇺🇸 美国 10
   - 🇨🇦 加拿大 04
+  - 🇯🇵 日本 14
   - 🇩🇪 德国 08
   - 🇬🇧 英国 08
   - 🇧🇷 巴西 01
@@ -4510,6 +5077,7 @@ proxy-groups:
   - 🇺🇸 美国 12
   - 🇨🇦 加拿大 06
   - 🇦🇪 阿联酋 01
+  - 🇯🇵 日本 15
   - 🇪🇸 西班牙 03
   - 🇪🇪 爱沙尼亚 01
   - 🇨🇭 瑞士 09
@@ -4535,6 +5103,7 @@ proxy-groups:
   - 🇮🇹 意大利 04
   - 🇩🇪 德国 11
   - 🇮🇹 意大利 05
+  - 🇳🇱 荷兰 08
   - 🇮🇹 意大利 06
   - 🇸🇪 瑞典 05
   - 🇫🇷 法国 06
@@ -4555,7 +5124,6 @@ proxy-groups:
   - 🇨🇦 加拿大 07
   - 🇮🇹 意大利 07
   - 🇩🇪 德国 16
-  - 🇦🇪 阿联酋 02
   - 🇫🇷 法国 07
   - 🇬🇧 英国 12
   - 🇧🇷 巴西 07
@@ -4576,16 +5144,10 @@ proxy-groups:
   - 🇧🇷 巴西 10
   - 🇳🇱 荷兰 10
   - 🇬🇧 英国 14
-  - 🇭🇰 香港_01 - v2raydog.com
-  - 🇳🇱 荷兰_01 - v2raydog.com
-  - 🇩🇪 德国_02 - v2raydog.com
-  - 🇩🇪 德国_05 - v2raydog.com
-  - 🇺🇸 美国_01 - v2raydog.com
-  - 🇩🇪 德国_07 - v2raydog.com
   - 🇸🇪 瑞典_01 - v2raydog.com
-  - 🇫🇮 芬兰_01 - v2raydog.com
-  - 🇩🇪 德国_06 - v2raydog.com
-  - 🇧🇷 巴西_02 - v2raydog.com
+  - 🇨🇭 瑞士_01 - v2raydog.com
+  - 🇩🇪 德国_05 - v2raydog.com
+  - 🇧🇷 巴西_03 - v2raydog.com
   - 🇺🇸_US_美国_IPV4
   - 🇺🇸_US_美国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (3)
@@ -4617,10 +5179,14 @@ proxy-groups:
   - 🇳🇿NZ新西兰丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇨🇦CA加拿大丨yoyapai.com (14)
+  - ❓未知丨yoyapai.com (59)
   - 🇪🇸ES西班牙丨yoyapai.com
+  - ❓未知丨yoyapai.com (62)
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇸🇬SG新加坡丨yoyapai.com (3)
   - 🇪🇸ES西班牙丨yoyapai.com (3)
+  - US美国(mibei77.com 米贝节点分享) (2)
   - US美国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (4)
   - US美国(mibei77.com 米贝节点分享) (5)
@@ -4653,6 +5219,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (35)
   - US美国(mibei77.com 米贝节点分享) (36)
   - US美国(mibei77.com 米贝节点分享) (38)
+  - US美国(mibei77.com 米贝节点分享) (39)
   - US美国(mibei77.com 米贝节点分享) (40)
   - US美国(mibei77.com 米贝节点分享) (41)
   - US美国(mibei77.com 米贝节点分享) (42)
@@ -4720,6 +5287,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (142)
   - US美国(mibei77.com 米贝节点分享) (143)
   - US美国(mibei77.com 米贝节点分享) (144)
+  - US美国(mibei77.com 米贝节点分享) (145)
   - US美国(mibei77.com 米贝节点分享) (146)
   - US美国(mibei77.com 米贝节点分享) (148)
   - US美国(mibei77.com 米贝节点分享) (149)
@@ -4765,6 +5333,7 @@ proxy-groups:
   - 🇺🇸US_549|1.5MB/s|A004-260618 [00498b6fe210]
   - 🇺🇸US_896|1.3MB/s|A004-260618 [005ee3bf3137]
   - 🇺🇸US_1989|1.1MB/s|A004-260618 [0084ed338d53]
+  - 🇺🇸US_859|2.9MB/s|M003-260806 [008c06737cd7]
   - 🇺🇸US_350|1.5MB/s|A004-260618 [00e116be2b62]
   - 🇺🇸US_764|1.2MB/s|F003-260618 [011f04a04f47]
   - 🇬🇧GB_42|605KB/s|M003-260806 [0161e28b29f0]
@@ -4772,25 +5341,38 @@ proxy-groups:
   - 🇫🇷FR_3|562KB/s|M003-260806 [017bcc751c01]
   - 🇺🇸US_281|1.5MB/s|A004-260618 [0186b9bf9a47]
   - 🇺🇸US_517|1.4MB/s|A004-260618 [018ad9b70ff7]
+  - 🇺🇸US_71|2.6MB/s|M003-260806 [01a252059459]
   - 🇺🇸US_437|1010KB/s|A004-260618 [01ac6b2bbb42]
+  - 🇺🇸US_2036|1.3MB/s|M003-260806 [01bb23c2130e]
+  - 🇺🇸US_1084|3.0MB/s|B004-260618 [01c18f5b937e]
   - 🇺🇸US_809|2.0MB/s|A001-260618 [01c3511665c7]
   - 🇺🇸US_1560|1.4MB/s|M003-260806 [01c7bc7e7523]
   - 🇺🇸US_1268|1.2MB/s|A004-260618 [02373a3c018b]
   - 🇺🇸US_211|1.0MB/s|A004-260618 [0267784556de]
+  - 🇺🇸US_2041|1.2MB/s|M003-260806 [026fd9fae7dd]
   - 🇺🇸US_479|1.4MB/s|A001-260618 [0293b2a0d0bb]
   - 🇺🇸US_1545|880KB/s|A004-260618 [02c84f04a4ed]
   - 🇺🇸US_799|1.7MB/s|R002-260618 [02e6bc6994ad]
   - 🇺🇸US_1749|1.3MB/s|A004-260618 [037eb1520fae]
+  - 🇺🇸US_382|1.1MB/s|M003-260806 [0384b42ef5f7]
+  - 🇺🇸US_1776|2.7MB/s|M003-260806 [0403db6401d7]
   - 🇳🇱NL_22|581KB/s|A003-260618 [041f865582a1]
   - 🇺🇸US_604|1.2MB/s|A004-260618 [044b4d473218]
+  - 🇺🇸US_328|2.1MB/s|B006-260618 [044f458dfe96]
   - 🇺🇸US_1275|581KB/s|A004-260618 [0470e6e0e417]
+  - 🇺🇸US_1233|725KB/s|M003-260806 [04867f16686f]
   - 🇺🇸US_1907|547KB/s|A004-260618 [04b1f1917ec1]
   - 🇺🇸US_994|1.3MB/s|A004-260618 [04b76742e107]
   - 🇺🇸US_1026|2.0MB/s|A004-260618 [04d85fb92ccf]
+  - 🇺🇸US_240|749KB/s|M003-260806 [04dd21120dd8]
   - 🇳🇱NL_61|541KB/s|B006-260618 [04f66f6f0a28]
   - 🇫🇷FR_64|577KB/s|M003-260806 [051b7f9fb1c5]
+  - 🇺🇸US_123|1.6MB/s|M003-260806 [05350458b5ba]
+  - 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
+  - 🇺🇸US_230|595KB/s|M003-260806 [054e4112a3e4]
   - 🇺🇸US_1874|2.2MB/s|A004-260618 [0581ba6a5f14]
   - 🇺🇸US_1055|1.0MB/s|A004-260618 [05cc568508ab]
+  - 🇺🇸US_1220|988KB/s|M003-260806 [05d1fdf82a54]
   - 🇩🇪DE_79|570KB/s|C001-260618 [05fb7f1a9604]
   - 🇺🇸US_952|2.5MB/s|C001-260618 [0615407e75ef]
   - 🇩🇪DE_62|571KB/s|B007-260618 [0620e056a84c]
@@ -4806,7 +5388,10 @@ proxy-groups:
   - 🇺🇸US_933|1.1MB/s|B007-260618 [07a7e158f2f2]
   - 🇨🇦CA_48|1.0MB/s|A004-260618 [07ab130333da]
   - 🇮🇹IT_18|540KB/s|C001-260618 [07c8ad57c7c0]
+  - 🇺🇸US_396|864KB/s|M003-260806 [07eb8d13d94c]
+  - 🇺🇸US_659|1.0MB/s|B004-260618 [07f224671d06]
   - 🇬🇧GB_45|538KB/s|B007-260618 [081b8a918f6f]
+  - 🇺🇸US_124|1.2MB/s|M003-260806 [083baa29c43f]
   - 🇺🇸US_810|984KB/s|A001-260618 [0848789192c8]
   - 🇺🇸US_62|1.0MB/s|A004-260618 [086b71da5bb0]
   - 🇨🇦CA_18|1.0MB/s|M003-260806 [087d6afd8947]
@@ -4833,6 +5418,7 @@ proxy-groups:
   - 🇺🇸US_908|1.2MB/s|A004-260618 [0ac5ed19970e]
   - 🇺🇸US_750|1.1MB/s|F003-260618 [0ac9bb87d82f]
   - 🇺🇸US_1421|1.2MB/s|F003-260618 [0ad1c39d35db]
+  - 🇲🇽MX_2|753KB/s|K001-260618 [0b122abd97a1]
   - 🇺🇸US_1904|1.8MB/s|A004-260618 [0b2d8ca3a7a8]
   - 🇺🇸US_650|1.9MB/s|B004-260618 [0b579bdcdd87]
   - 🇨🇦CA_59|1017KB/s|A004-260618 [0b679f38bfdc]
@@ -4844,17 +5430,31 @@ proxy-groups:
   - 🇺🇸US_530|1.4MB/s|A004-260618 [0bd92c376e78]
   - 🇳🇱NL_36|584KB/s|B007-260618 [0be7bd33865b]
   - 🇺🇸US_169|1.2MB/s|B007-260618 [0bfad75a3202]
+  - 🇺🇸US_256|2.2MB/s|B007-260618 [0c067fe23766]
   - 🇨🇦CA_127|1.1MB/s|A004-260618 [0c3d328a17a7]
   - 🇺🇸US_445|930KB/s|A004-260618 [0c97a4e7ff56]
   - 🇺🇸US_45|604KB/s|B007-260618 [0ca2e846499b]
+  - 🇺🇸US_1777|3.0MB/s|M003-260806 [0ca7fe134118]
   - 🇺🇸US_172|521KB/s|A004-260618 [0ccf6aebe480]
+  - 🇺🇸US_117|1.6MB/s|M003-260806 [0cf9bab2ece2]
   - 🇺🇸US_364|1.2MB/s|A004-260618 [0cfb14e9665f]
   - 🇺🇸US_1869|1.2MB/s|A004-260618 [0d02852cfe2e]
+  - 🇺🇸US_125|876KB/s|M003-260806 [0d2c57667601]
   - 🇺🇸US_1336|897KB/s|A004-260618 [0d4690ace859]
+  - 🇺🇸US_65|843KB/s|B004-260618 [0d54a2e59352]
+  - 🇺🇸US_537|1.3MB/s|A004-260618 [0d782e1241e2]
+  - 🇺🇸US_1242|3.2MB/s|M003-260806 [0da64cb98038]
+  - 🇺🇸US_1626|5.0MB/s|A004-260618 [0e0b61fd009b]
+  - 🇺🇸US_1838|2.1MB/s|M003-260806 [0e0e67878f74]
+  - 🇺🇸US_1733|1.1MB/s|M003-260806 [0e210d0a406a]
+  - 🇫🇷FR_18|579KB/s|F003-260618 [0e321673d318]
 - name: ♻️ 自动测速
   type: url-test
   proxies:
+  - 🇯🇵 日本 01
+  - 🇯🇵 日本 04
   - 🇯🇵 日本 06
+  - 🇯🇵 日本 09
   - 🇦🇺 澳大利亚 01
   - 🇸🇬 新加坡 01
   - 🇸🇬 新加坡 02
@@ -4869,6 +5469,7 @@ proxy-groups:
   - 🇺🇸 美国 06
   - 🇺🇸 美国 07
   - 🇯🇵 日本 11
+  - 🇯🇵 日本 12
   - 🇺🇸 美国 08
   - 🇨🇦 加拿大 02
   - 🇬🇧 英国 01
@@ -4921,6 +5522,7 @@ proxy-groups:
   - 🇲🇾 马来西亚 01
   - 🇺🇸 美国 10
   - 🇨🇦 加拿大 04
+  - 🇯🇵 日本 14
   - 🇩🇪 德国 08
   - 🇬🇧 英国 08
   - 🇧🇷 巴西 01
@@ -4934,6 +5536,7 @@ proxy-groups:
   - 🇺🇸 美国 12
   - 🇨🇦 加拿大 06
   - 🇦🇪 阿联酋 01
+  - 🇯🇵 日本 15
   - 🇪🇸 西班牙 03
   - 🇪🇪 爱沙尼亚 01
   - 🇨🇭 瑞士 09
@@ -4959,6 +5562,7 @@ proxy-groups:
   - 🇮🇹 意大利 04
   - 🇩🇪 德国 11
   - 🇮🇹 意大利 05
+  - 🇳🇱 荷兰 08
   - 🇮🇹 意大利 06
   - 🇸🇪 瑞典 05
   - 🇫🇷 法国 06
@@ -4979,7 +5583,6 @@ proxy-groups:
   - 🇨🇦 加拿大 07
   - 🇮🇹 意大利 07
   - 🇩🇪 德国 16
-  - 🇦🇪 阿联酋 02
   - 🇫🇷 法国 07
   - 🇬🇧 英国 12
   - 🇧🇷 巴西 07
@@ -5000,16 +5603,10 @@ proxy-groups:
   - 🇧🇷 巴西 10
   - 🇳🇱 荷兰 10
   - 🇬🇧 英国 14
-  - 🇭🇰 香港_01 - v2raydog.com
-  - 🇳🇱 荷兰_01 - v2raydog.com
-  - 🇩🇪 德国_02 - v2raydog.com
-  - 🇩🇪 德国_05 - v2raydog.com
-  - 🇺🇸 美国_01 - v2raydog.com
-  - 🇩🇪 德国_07 - v2raydog.com
   - 🇸🇪 瑞典_01 - v2raydog.com
-  - 🇫🇮 芬兰_01 - v2raydog.com
-  - 🇩🇪 德国_06 - v2raydog.com
-  - 🇧🇷 巴西_02 - v2raydog.com
+  - 🇨🇭 瑞士_01 - v2raydog.com
+  - 🇩🇪 德国_05 - v2raydog.com
+  - 🇧🇷 巴西_03 - v2raydog.com
   - 🇺🇸_US_美国_IPV4
   - 🇺🇸_US_美国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (3)
@@ -5041,10 +5638,14 @@ proxy-groups:
   - 🇳🇿NZ新西兰丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇨🇦CA加拿大丨yoyapai.com (14)
+  - ❓未知丨yoyapai.com (59)
   - 🇪🇸ES西班牙丨yoyapai.com
+  - ❓未知丨yoyapai.com (62)
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇸🇬SG新加坡丨yoyapai.com (3)
   - 🇪🇸ES西班牙丨yoyapai.com (3)
+  - US美国(mibei77.com 米贝节点分享) (2)
   - US美国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (4)
   - US美国(mibei77.com 米贝节点分享) (5)
@@ -5077,6 +5678,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (35)
   - US美国(mibei77.com 米贝节点分享) (36)
   - US美国(mibei77.com 米贝节点分享) (38)
+  - US美国(mibei77.com 米贝节点分享) (39)
   - US美国(mibei77.com 米贝节点分享) (40)
   - US美国(mibei77.com 米贝节点分享) (41)
   - US美国(mibei77.com 米贝节点分享) (42)
@@ -5144,6 +5746,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (142)
   - US美国(mibei77.com 米贝节点分享) (143)
   - US美国(mibei77.com 米贝节点分享) (144)
+  - US美国(mibei77.com 米贝节点分享) (145)
   - US美国(mibei77.com 米贝节点分享) (146)
   - US美国(mibei77.com 米贝节点分享) (148)
   - US美国(mibei77.com 米贝节点分享) (149)
@@ -5189,6 +5792,7 @@ proxy-groups:
   - 🇺🇸US_549|1.5MB/s|A004-260618 [00498b6fe210]
   - 🇺🇸US_896|1.3MB/s|A004-260618 [005ee3bf3137]
   - 🇺🇸US_1989|1.1MB/s|A004-260618 [0084ed338d53]
+  - 🇺🇸US_859|2.9MB/s|M003-260806 [008c06737cd7]
   - 🇺🇸US_350|1.5MB/s|A004-260618 [00e116be2b62]
   - 🇺🇸US_764|1.2MB/s|F003-260618 [011f04a04f47]
   - 🇬🇧GB_42|605KB/s|M003-260806 [0161e28b29f0]
@@ -5196,25 +5800,38 @@ proxy-groups:
   - 🇫🇷FR_3|562KB/s|M003-260806 [017bcc751c01]
   - 🇺🇸US_281|1.5MB/s|A004-260618 [0186b9bf9a47]
   - 🇺🇸US_517|1.4MB/s|A004-260618 [018ad9b70ff7]
+  - 🇺🇸US_71|2.6MB/s|M003-260806 [01a252059459]
   - 🇺🇸US_437|1010KB/s|A004-260618 [01ac6b2bbb42]
+  - 🇺🇸US_2036|1.3MB/s|M003-260806 [01bb23c2130e]
+  - 🇺🇸US_1084|3.0MB/s|B004-260618 [01c18f5b937e]
   - 🇺🇸US_809|2.0MB/s|A001-260618 [01c3511665c7]
   - 🇺🇸US_1560|1.4MB/s|M003-260806 [01c7bc7e7523]
   - 🇺🇸US_1268|1.2MB/s|A004-260618 [02373a3c018b]
   - 🇺🇸US_211|1.0MB/s|A004-260618 [0267784556de]
+  - 🇺🇸US_2041|1.2MB/s|M003-260806 [026fd9fae7dd]
   - 🇺🇸US_479|1.4MB/s|A001-260618 [0293b2a0d0bb]
   - 🇺🇸US_1545|880KB/s|A004-260618 [02c84f04a4ed]
   - 🇺🇸US_799|1.7MB/s|R002-260618 [02e6bc6994ad]
   - 🇺🇸US_1749|1.3MB/s|A004-260618 [037eb1520fae]
+  - 🇺🇸US_382|1.1MB/s|M003-260806 [0384b42ef5f7]
+  - 🇺🇸US_1776|2.7MB/s|M003-260806 [0403db6401d7]
   - 🇳🇱NL_22|581KB/s|A003-260618 [041f865582a1]
   - 🇺🇸US_604|1.2MB/s|A004-260618 [044b4d473218]
+  - 🇺🇸US_328|2.1MB/s|B006-260618 [044f458dfe96]
   - 🇺🇸US_1275|581KB/s|A004-260618 [0470e6e0e417]
+  - 🇺🇸US_1233|725KB/s|M003-260806 [04867f16686f]
   - 🇺🇸US_1907|547KB/s|A004-260618 [04b1f1917ec1]
   - 🇺🇸US_994|1.3MB/s|A004-260618 [04b76742e107]
   - 🇺🇸US_1026|2.0MB/s|A004-260618 [04d85fb92ccf]
+  - 🇺🇸US_240|749KB/s|M003-260806 [04dd21120dd8]
   - 🇳🇱NL_61|541KB/s|B006-260618 [04f66f6f0a28]
   - 🇫🇷FR_64|577KB/s|M003-260806 [051b7f9fb1c5]
+  - 🇺🇸US_123|1.6MB/s|M003-260806 [05350458b5ba]
+  - 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
+  - 🇺🇸US_230|595KB/s|M003-260806 [054e4112a3e4]
   - 🇺🇸US_1874|2.2MB/s|A004-260618 [0581ba6a5f14]
   - 🇺🇸US_1055|1.0MB/s|A004-260618 [05cc568508ab]
+  - 🇺🇸US_1220|988KB/s|M003-260806 [05d1fdf82a54]
   - 🇩🇪DE_79|570KB/s|C001-260618 [05fb7f1a9604]
   - 🇺🇸US_952|2.5MB/s|C001-260618 [0615407e75ef]
   - 🇩🇪DE_62|571KB/s|B007-260618 [0620e056a84c]
@@ -5230,7 +5847,10 @@ proxy-groups:
   - 🇺🇸US_933|1.1MB/s|B007-260618 [07a7e158f2f2]
   - 🇨🇦CA_48|1.0MB/s|A004-260618 [07ab130333da]
   - 🇮🇹IT_18|540KB/s|C001-260618 [07c8ad57c7c0]
+  - 🇺🇸US_396|864KB/s|M003-260806 [07eb8d13d94c]
+  - 🇺🇸US_659|1.0MB/s|B004-260618 [07f224671d06]
   - 🇬🇧GB_45|538KB/s|B007-260618 [081b8a918f6f]
+  - 🇺🇸US_124|1.2MB/s|M003-260806 [083baa29c43f]
   - 🇺🇸US_810|984KB/s|A001-260618 [0848789192c8]
   - 🇺🇸US_62|1.0MB/s|A004-260618 [086b71da5bb0]
   - 🇨🇦CA_18|1.0MB/s|M003-260806 [087d6afd8947]
@@ -5257,6 +5877,7 @@ proxy-groups:
   - 🇺🇸US_908|1.2MB/s|A004-260618 [0ac5ed19970e]
   - 🇺🇸US_750|1.1MB/s|F003-260618 [0ac9bb87d82f]
   - 🇺🇸US_1421|1.2MB/s|F003-260618 [0ad1c39d35db]
+  - 🇲🇽MX_2|753KB/s|K001-260618 [0b122abd97a1]
   - 🇺🇸US_1904|1.8MB/s|A004-260618 [0b2d8ca3a7a8]
   - 🇺🇸US_650|1.9MB/s|B004-260618 [0b579bdcdd87]
   - 🇨🇦CA_59|1017KB/s|A004-260618 [0b679f38bfdc]
@@ -5268,13 +5889,24 @@ proxy-groups:
   - 🇺🇸US_530|1.4MB/s|A004-260618 [0bd92c376e78]
   - 🇳🇱NL_36|584KB/s|B007-260618 [0be7bd33865b]
   - 🇺🇸US_169|1.2MB/s|B007-260618 [0bfad75a3202]
+  - 🇺🇸US_256|2.2MB/s|B007-260618 [0c067fe23766]
   - 🇨🇦CA_127|1.1MB/s|A004-260618 [0c3d328a17a7]
   - 🇺🇸US_445|930KB/s|A004-260618 [0c97a4e7ff56]
   - 🇺🇸US_45|604KB/s|B007-260618 [0ca2e846499b]
+  - 🇺🇸US_1777|3.0MB/s|M003-260806 [0ca7fe134118]
   - 🇺🇸US_172|521KB/s|A004-260618 [0ccf6aebe480]
+  - 🇺🇸US_117|1.6MB/s|M003-260806 [0cf9bab2ece2]
   - 🇺🇸US_364|1.2MB/s|A004-260618 [0cfb14e9665f]
   - 🇺🇸US_1869|1.2MB/s|A004-260618 [0d02852cfe2e]
+  - 🇺🇸US_125|876KB/s|M003-260806 [0d2c57667601]
   - 🇺🇸US_1336|897KB/s|A004-260618 [0d4690ace859]
+  - 🇺🇸US_65|843KB/s|B004-260618 [0d54a2e59352]
+  - 🇺🇸US_537|1.3MB/s|A004-260618 [0d782e1241e2]
+  - 🇺🇸US_1242|3.2MB/s|M003-260806 [0da64cb98038]
+  - 🇺🇸US_1626|5.0MB/s|A004-260618 [0e0b61fd009b]
+  - 🇺🇸US_1838|2.1MB/s|M003-260806 [0e0e67878f74]
+  - 🇺🇸US_1733|1.1MB/s|M003-260806 [0e210d0a406a]
+  - 🇫🇷FR_18|579KB/s|F003-260618 [0e321673d318]
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
