@@ -4,9 +4,9 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇯🇵 日本 01
+- name: 🇯🇵 日本 02
   type: ss
-  server: 8.216.6.19
+  server: 8.216.9.154
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -18,12 +18,26 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇯🇵 日本 06
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇺🇸 美国 01
   type: ss
   server: 185.116.173.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 10
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
 - name: 🇯🇵 日本 11
   type: ss
@@ -94,13 +108,6 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 荷兰 03
-  type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - name: 🇬🇧 英国 02
   type: ss
@@ -199,13 +206,6 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 芬兰 01
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
 - name: 🇪🇸 西班牙 01
   type: ss
@@ -412,13 +412,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 日本 15
-  type: ss
-  server: 8.216.15.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - name: 🇫🇷 法国 08
   type: ss
   server: 167.17.64.22
@@ -503,6 +496,17 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   udp: true
+- name: 🇹🇭 泰国 01
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇺🇸 美国 08
   type: ss
   server: 216.122.186.45
@@ -550,6 +554,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇯🇵 日本 17
+  type: ss
+  server: 8.211.174.60
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇬🇧 英国 05
   type: ss
   server: 172.99.190.149
@@ -584,13 +595,6 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 18
-  type: ss
-  server: 8.209.249.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
   udp: true
 - name: 🇬🇧 英国 06
   type: ss
@@ -742,8 +746,8 @@ proxies:
   sni: nl.nobelchat.ru
   obfs: salamander
   obfs-password: SalamanderNL2026
-- name: 🇳🇱 荷兰_02 - v2raydog.com
-  server: 95.155.131.160
+- name: 🇬🇧 英国_01 - v2raydog.com
+  server: 87.82.61.124
   port: 52014
   type: vless
   udp: true
@@ -757,13 +761,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇳🇱 荷兰_04 - v2raydog.com
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  type: ss
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4
   server: 38.174.184.195
@@ -933,20 +930,6 @@ proxies:
   down: '20'
   auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇫🇷_FR_法国_IPV4
-  server: 62.210.70.191
-  port: 33221
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- type: hysteria
   name: 🇺🇸_US_美国_IPV4 (15)
   server: 204.202.24.20
   port: 35678
@@ -1016,38 +999,6 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  server: 188.114.99.137
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
 - type: vless
   name: ❓未知丨yoyapai.com (3)
   server: 6eceedt.tr2.safetunn.shop
@@ -1362,6 +1313,20 @@ proxies:
     headers:
       Host: jp3.yohototo.top
 - type: vless
+  name: NL荷兰(mibei77.com 米贝节点分享)
+  server: 104.171.135.229
+  port: 443
+  uuid: Fluffy_VPN-Oth8rOq3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: absolute-disaster.org
+  sni: absolute-disaster.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
+- type: vless
   name: DE德国(mibei77.com 米贝节点分享) (6)
   server: 45.43.206.43
   port: 52014
@@ -1460,6 +1425,22 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- type: vless
+  name: 阿根廷(mibei77.com 米贝节点分享)
+  server: 48.102.236.10
+  port: 2083
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  udp: true
+  tls: true
+  servername: speedtestmark.com
+  sni: speedtestmark.com
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless-ws
 - name: 🇫🇷FR_123|563KB/s|M003-260806 [000171a97444]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1545,6 +1526,25 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_1969|3.1MB/s|M003-260806 [008c06737cd7]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: saas.sin.fan
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp18.1145678.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: vp18.1145678.xyz
 - name: 🇺🇸US_1488|2.0MB/s|A004-260618 [00c42e0272cf]
   alterId: 0
   cipher: auto
@@ -1566,6 +1566,14 @@ proxies:
   port: 19999
   server: 38.121.43.231
   sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_2712|1.1MB/s|M003-260806 [01496dffa712]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.87
+  sub_tag: M003-260806
   type: ss
   udp: true
 - name: 🇬🇧GB_238|541KB/s|M003-260806 [015434978df5]
@@ -1838,14 +1846,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
-- name: 🇺🇸US_2901|526KB/s|R002-260618 [03d2978930c1]
-  port: 9443
-  server: 149.102.227.91
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - name: 🇺🇸US_2279|997KB/s|B007-260618 [03e97b0e195e]
   alterId: 0
   cipher: auto
@@ -2115,6 +2115,22 @@ proxies:
   server: 82.38.31.35
   type: ss
   udp: true
+- name: 🇺🇸US_3102|3.6MB/s|B004-260618 [069e5e5e8c68]
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  sub_tag: B004-260618
+  type: vless
+  udp: true
+  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
+  ws-opts:
+    headers:
+      Host: worker3.cipek2755.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
 - name: 🇺🇸US_1323|964KB/s|B007-260618 [06b3ae357902]
   alterId: 0
   cipher: auto
@@ -2282,6 +2298,29 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_3114|1.3MB/s|B004-260618 [0848b748e116]
+  alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 443
+  server: cf.090227.xyz
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
 - name: 🇺🇸US_1576|1.1MB/s|A004-260618 [086b71da5bb0]
   alterId: 0
   cipher: auto
@@ -2509,21 +2548,6 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇺🇸US_1440|2.3MB/s|A001-260618 [0a592d259424]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 69.10.173.62
-  skip-cert-verify: false
-  sub_tag: A001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
 - name: 🇬🇧GB_54|621KB/s|M003-260806 [0a6e5a6e0411]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2970,6 +2994,14 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇫🇷FR_133|576KB/s|M003-260806 [0c217787e4d9]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.28
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - name: 🇨🇦CA_118|1.1MB/s|A004-260618 [0c3d328a17a7]
   alterId: 0
   cipher: auto
@@ -3328,15 +3360,33 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_320|1.4MB/s|A004-260618 [1104dfa52daa]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.22.17.94
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_2012|1.1MB/s|M003-260806 [1121344c9b5e]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.160.12.168
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动测速
   - DIRECT
-  - 🇯🇵 日本 01
+  - 🇯🇵 日本 02
   - 🇸🇬 新加坡 01
+  - 🇯🇵 日本 06
   - 🇺🇸 美国 01
+  - 🇯🇵 日本 10
   - 🇯🇵 日本 11
   - 🇨🇦 加拿大 01
   - 🇺🇸 美国 02
@@ -3347,7 +3397,6 @@ proxy-groups:
   - 🇫🇷 法国 01
   - 🇻🇳 越南 01
   - 🇳🇱 荷兰 02
-  - 🇳🇱 荷兰 03
   - 🇬🇧 英国 02
   - 🇪🇪 爱沙尼亚 01
   - 🇳🇱 荷兰 04
@@ -3362,7 +3411,6 @@ proxy-groups:
   - 🇫🇷 法国 04
   - 🇨🇭 瑞士 01
   - 🇮🇹 意大利 02
-  - 🇫🇮 芬兰 01
   - 🇪🇸 西班牙 01
   - 🇨🇭 瑞士 02
   - 🇩🇪 德国 01
@@ -3392,7 +3440,6 @@ proxy-groups:
   - 🇰🇷 韩国 01
   - 🇬🇧 英国 04
   - 🇺🇸 美国 07
-  - 🇯🇵 日本 15
   - 🇫🇷 法国 08
   - 🇭🇰 香港 01
   - 🇮🇹 意大利 04
@@ -3405,18 +3452,19 @@ proxy-groups:
   - 🇮🇱 以色列 02
   - 🇿🇦 南非 01
   - 🇳🇱 荷兰 10
+  - 🇹🇭 泰国 01
   - 🇺🇸 美国 08
   - 🇸🇪 瑞典 02
   - 🇸🇬 新加坡 03
   - 🇸🇬 新加坡 04
   - 🇫🇷 法国 12
   - 🇨🇦 加拿大 05
+  - 🇯🇵 日本 17
   - 🇬🇧 英国 05
   - 🇸🇪 瑞典 03
   - 🇩🇪 德国 04
   - 🇫🇷 法国 13
   - 🇪🇸 西班牙 07
-  - 🇯🇵 日本 18
   - 🇬🇧 英国 06
   - 🇨🇦 加拿大 06
   - 🇬🇧 英国 07
@@ -3437,8 +3485,7 @@ proxy-groups:
   - 🌐 其他 04
   - 🌐 其他 05
   - 🌐 其他 06
-  - 🇳🇱 荷兰_02 - v2raydog.com
-  - 🇳🇱 荷兰_04 - v2raydog.com
+  - 🇬🇧 英国_01 - v2raydog.com
   - 🇺🇸_US_美国_IPV4
   - 🇺🇸_US_美国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (3)
@@ -3451,14 +3498,11 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (12)
   - 🇺🇸_US_美国_IPV4 (13)
   - 🇺🇸_US_美国_IPV4 (14)
-  - 🇫🇷_FR_法国_IPV4
   - 🇺🇸_US_美国_IPV4 (15)
   - 🇺🇸_US_美国_IPV4 (17)
   - 🇺🇸_US_美国_IPV4 (18)
   - 🇺🇸_US_美国_IPV4 (19)
   - 🇺🇸_US_美国_IPV4 (20)
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ❓未知丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (7)
   - 🇩🇪DE德国丨yoyapai.com (6)
@@ -3486,6 +3530,7 @@ proxy-groups:
   - ❓未知丨yoyapai.com (87)
   - 🇩🇪DE德国 (4)
   - US美国(mibei77.com 米贝节点分享) (44)
+  - NL荷兰(mibei77.com 米贝节点分享)
   - DE德国(mibei77.com 米贝节点分享) (6)
   - 芬兰(mibei77.com 米贝节点分享)
   - 芬兰(mibei77.com 米贝节点分享) (4)
@@ -3493,6 +3538,7 @@ proxy-groups:
   - 巴西(mibei77.com 米贝节点分享) (2)
   - 巴西(mibei77.com 米贝节点分享) (4)
   - 巴西(mibei77.com 米贝节点分享) (5)
+  - 阿根廷(mibei77.com 米贝节点分享)
   - 🇫🇷FR_123|563KB/s|M003-260806 [000171a97444]
   - 🇺🇸US_1029|1.1MB/s|A004-260618 [00212c77f2b7]
   - 🇺🇸US_84|1.6MB/s|A004-260618 [0031c9b3b996]
@@ -3501,8 +3547,10 @@ proxy-groups:
   - 🇺🇸US_537|1.4MB/s|A004-260618 [005ee3bf3137]
   - 🇬🇧GB_133|619KB/s|M003-260806 [006e3f918c36]
   - 🇺🇸US_1314|540KB/s|A004-260618 [0084ed338d53]
+  - 🇺🇸US_1969|3.1MB/s|M003-260806 [008c06737cd7]
   - 🇺🇸US_1488|2.0MB/s|A004-260618 [00c42e0272cf]
   - 🇺🇸US_83|1.3MB/s|A004-260618 [00e116be2b62]
+  - 🇺🇸US_2712|1.1MB/s|M003-260806 [01496dffa712]
   - 🇬🇧GB_238|541KB/s|M003-260806 [015434978df5]
   - 🇬🇧GB_43|602KB/s|M003-260806 [0161e28b29f0]
   - 🇧🇪BE_9|586KB/s|F003-260618 [016bbedd1288]
@@ -3528,7 +3576,6 @@ proxy-groups:
   - 🇺🇸US_1563|3.1MB/s|M003-260806 [033fd3c85892]
   - 🇺🇸US_1070|1.3MB/s|A004-260618 [037eb1520fae]
   - 🇺🇸US_1467|1.6MB/s|P002-260618 [03ae734160f6]
-  - 🇺🇸US_2901|526KB/s|R002-260618 [03d2978930c1]
   - 🇺🇸US_2279|997KB/s|B007-260618 [03e97b0e195e]
   - 🇳🇱NL_95|553KB/s|A003-260618 [041f865582a1]
   - 🇺🇸US_346|1.3MB/s|A004-260618 [044b4d473218]
@@ -3553,6 +3600,7 @@ proxy-groups:
   - 🇺🇸US_2065|1.8MB/s|A004-260618 [0623ee31d5ea]
   - 🇨🇦CA_94|1.1MB/s|R002-260618 [066156327606]
   - 🇳🇱NL_57|547KB/s [067369cc7995]
+  - 🇺🇸US_3102|3.6MB/s|B004-260618 [069e5e5e8c68]
   - 🇺🇸US_1323|964KB/s|B007-260618 [06b3ae357902]
   - 🇺🇸US_215|1.0MB/s|A004-260618 [06df860a0517]
   - 🇺🇸US_941|1.4MB/s|A004-260618 [06f9c3211cac]
@@ -3567,6 +3615,7 @@ proxy-groups:
   - 🇬🇧GB_161|612KB/s|M003-260806 [0820777213ba]
   - 🇬🇧GB_190|580KB/s|M003-260806 [082886c7237f]
   - 🇺🇸US_482|1.1MB/s|A001-260618 [0848789192c8]
+  - 🇺🇸US_3114|1.3MB/s|B004-260618 [0848b748e116]
   - 🇺🇸US_1576|1.1MB/s|A004-260618 [086b71da5bb0]
   - 🇨🇦CA_24|1.2MB/s|M003-260806 [087d6afd8947]
   - 🇬🇧GB_59|611KB/s|B007-260618 [08818f8cef94]
@@ -3590,7 +3639,6 @@ proxy-groups:
   - 🇺🇸US_1935|982KB/s|B007-260618 [09cea95d898c]
   - 🇫🇷FR_22|577KB/s|M003-260806 [0a17ed89c3e9]
   - 🇺🇸US_1051|872KB/s|M003-260806 [0a28cc23f1e3]
-  - 🇺🇸US_1440|2.3MB/s|A001-260618 [0a592d259424]
   - 🇬🇧GB_54|621KB/s|M003-260806 [0a6e5a6e0411]
   - 🇺🇸US_2703|1.4MB/s|M003-260806 [0a74e552f15b]
   - 🇨🇦CA_179|1.1MB/s|A004-260618 [0a77c52aecf9]
@@ -3629,6 +3677,7 @@ proxy-groups:
   - 🇳🇱NL_49|567KB/s|B007-260618 [0be7bd33865b]
   - 🇺🇸US_152|1.2MB/s|B007-260618 [0bfad75a3202]
   - 🇺🇸US_1751|955KB/s|M003-260806 [0bfbd83f7b70]
+  - 🇫🇷FR_133|576KB/s|M003-260806 [0c217787e4d9]
   - 🇨🇦CA_118|1.1MB/s|A004-260618 [0c3d328a17a7]
   - 🇬🇧GB_18|540KB/s|A001-260618 [0c63e01e7dad]
   - 🇺🇸US_1180|1.1MB/s|A004-260618 [0c97a4e7ff56]
@@ -3662,12 +3711,16 @@ proxy-groups:
   - 🇺🇸US_2932|862KB/s|M003-260806 [10d5a0d5470c]
   - 🇺🇸US_2058|2.9MB/s|M003-260806 [10da927a4e7a]
   - 🇺🇸US_1547|775KB/s|A004-260618 [10ef2276eb32]
+  - 🇺🇸US_320|1.4MB/s|A004-260618 [1104dfa52daa]
+  - 🇺🇸US_2012|1.1MB/s|M003-260806 [1121344c9b5e]
 - name: ♻️ 自动测速
   type: url-test
   proxies:
-  - 🇯🇵 日本 01
+  - 🇯🇵 日本 02
   - 🇸🇬 新加坡 01
+  - 🇯🇵 日本 06
   - 🇺🇸 美国 01
+  - 🇯🇵 日本 10
   - 🇯🇵 日本 11
   - 🇨🇦 加拿大 01
   - 🇺🇸 美国 02
@@ -3678,7 +3731,6 @@ proxy-groups:
   - 🇫🇷 法国 01
   - 🇻🇳 越南 01
   - 🇳🇱 荷兰 02
-  - 🇳🇱 荷兰 03
   - 🇬🇧 英国 02
   - 🇪🇪 爱沙尼亚 01
   - 🇳🇱 荷兰 04
@@ -3693,7 +3745,6 @@ proxy-groups:
   - 🇫🇷 法国 04
   - 🇨🇭 瑞士 01
   - 🇮🇹 意大利 02
-  - 🇫🇮 芬兰 01
   - 🇪🇸 西班牙 01
   - 🇨🇭 瑞士 02
   - 🇩🇪 德国 01
@@ -3723,7 +3774,6 @@ proxy-groups:
   - 🇰🇷 韩国 01
   - 🇬🇧 英国 04
   - 🇺🇸 美国 07
-  - 🇯🇵 日本 15
   - 🇫🇷 法国 08
   - 🇭🇰 香港 01
   - 🇮🇹 意大利 04
@@ -3736,18 +3786,19 @@ proxy-groups:
   - 🇮🇱 以色列 02
   - 🇿🇦 南非 01
   - 🇳🇱 荷兰 10
+  - 🇹🇭 泰国 01
   - 🇺🇸 美国 08
   - 🇸🇪 瑞典 02
   - 🇸🇬 新加坡 03
   - 🇸🇬 新加坡 04
   - 🇫🇷 法国 12
   - 🇨🇦 加拿大 05
+  - 🇯🇵 日本 17
   - 🇬🇧 英国 05
   - 🇸🇪 瑞典 03
   - 🇩🇪 德国 04
   - 🇫🇷 法国 13
   - 🇪🇸 西班牙 07
-  - 🇯🇵 日本 18
   - 🇬🇧 英国 06
   - 🇨🇦 加拿大 06
   - 🇬🇧 英国 07
@@ -3768,8 +3819,7 @@ proxy-groups:
   - 🌐 其他 04
   - 🌐 其他 05
   - 🌐 其他 06
-  - 🇳🇱 荷兰_02 - v2raydog.com
-  - 🇳🇱 荷兰_04 - v2raydog.com
+  - 🇬🇧 英国_01 - v2raydog.com
   - 🇺🇸_US_美国_IPV4
   - 🇺🇸_US_美国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (3)
@@ -3782,14 +3832,11 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (12)
   - 🇺🇸_US_美国_IPV4 (13)
   - 🇺🇸_US_美国_IPV4 (14)
-  - 🇫🇷_FR_法国_IPV4
   - 🇺🇸_US_美国_IPV4 (15)
   - 🇺🇸_US_美国_IPV4 (17)
   - 🇺🇸_US_美国_IPV4 (18)
   - 🇺🇸_US_美国_IPV4 (19)
   - 🇺🇸_US_美国_IPV4 (20)
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - ❓未知丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (7)
   - 🇩🇪DE德国丨yoyapai.com (6)
@@ -3817,6 +3864,7 @@ proxy-groups:
   - ❓未知丨yoyapai.com (87)
   - 🇩🇪DE德国 (4)
   - US美国(mibei77.com 米贝节点分享) (44)
+  - NL荷兰(mibei77.com 米贝节点分享)
   - DE德国(mibei77.com 米贝节点分享) (6)
   - 芬兰(mibei77.com 米贝节点分享)
   - 芬兰(mibei77.com 米贝节点分享) (4)
@@ -3824,6 +3872,7 @@ proxy-groups:
   - 巴西(mibei77.com 米贝节点分享) (2)
   - 巴西(mibei77.com 米贝节点分享) (4)
   - 巴西(mibei77.com 米贝节点分享) (5)
+  - 阿根廷(mibei77.com 米贝节点分享)
   - 🇫🇷FR_123|563KB/s|M003-260806 [000171a97444]
   - 🇺🇸US_1029|1.1MB/s|A004-260618 [00212c77f2b7]
   - 🇺🇸US_84|1.6MB/s|A004-260618 [0031c9b3b996]
@@ -3832,8 +3881,10 @@ proxy-groups:
   - 🇺🇸US_537|1.4MB/s|A004-260618 [005ee3bf3137]
   - 🇬🇧GB_133|619KB/s|M003-260806 [006e3f918c36]
   - 🇺🇸US_1314|540KB/s|A004-260618 [0084ed338d53]
+  - 🇺🇸US_1969|3.1MB/s|M003-260806 [008c06737cd7]
   - 🇺🇸US_1488|2.0MB/s|A004-260618 [00c42e0272cf]
   - 🇺🇸US_83|1.3MB/s|A004-260618 [00e116be2b62]
+  - 🇺🇸US_2712|1.1MB/s|M003-260806 [01496dffa712]
   - 🇬🇧GB_238|541KB/s|M003-260806 [015434978df5]
   - 🇬🇧GB_43|602KB/s|M003-260806 [0161e28b29f0]
   - 🇧🇪BE_9|586KB/s|F003-260618 [016bbedd1288]
@@ -3859,7 +3910,6 @@ proxy-groups:
   - 🇺🇸US_1563|3.1MB/s|M003-260806 [033fd3c85892]
   - 🇺🇸US_1070|1.3MB/s|A004-260618 [037eb1520fae]
   - 🇺🇸US_1467|1.6MB/s|P002-260618 [03ae734160f6]
-  - 🇺🇸US_2901|526KB/s|R002-260618 [03d2978930c1]
   - 🇺🇸US_2279|997KB/s|B007-260618 [03e97b0e195e]
   - 🇳🇱NL_95|553KB/s|A003-260618 [041f865582a1]
   - 🇺🇸US_346|1.3MB/s|A004-260618 [044b4d473218]
@@ -3884,6 +3934,7 @@ proxy-groups:
   - 🇺🇸US_2065|1.8MB/s|A004-260618 [0623ee31d5ea]
   - 🇨🇦CA_94|1.1MB/s|R002-260618 [066156327606]
   - 🇳🇱NL_57|547KB/s [067369cc7995]
+  - 🇺🇸US_3102|3.6MB/s|B004-260618 [069e5e5e8c68]
   - 🇺🇸US_1323|964KB/s|B007-260618 [06b3ae357902]
   - 🇺🇸US_215|1.0MB/s|A004-260618 [06df860a0517]
   - 🇺🇸US_941|1.4MB/s|A004-260618 [06f9c3211cac]
@@ -3898,6 +3949,7 @@ proxy-groups:
   - 🇬🇧GB_161|612KB/s|M003-260806 [0820777213ba]
   - 🇬🇧GB_190|580KB/s|M003-260806 [082886c7237f]
   - 🇺🇸US_482|1.1MB/s|A001-260618 [0848789192c8]
+  - 🇺🇸US_3114|1.3MB/s|B004-260618 [0848b748e116]
   - 🇺🇸US_1576|1.1MB/s|A004-260618 [086b71da5bb0]
   - 🇨🇦CA_24|1.2MB/s|M003-260806 [087d6afd8947]
   - 🇬🇧GB_59|611KB/s|B007-260618 [08818f8cef94]
@@ -3921,7 +3973,6 @@ proxy-groups:
   - 🇺🇸US_1935|982KB/s|B007-260618 [09cea95d898c]
   - 🇫🇷FR_22|577KB/s|M003-260806 [0a17ed89c3e9]
   - 🇺🇸US_1051|872KB/s|M003-260806 [0a28cc23f1e3]
-  - 🇺🇸US_1440|2.3MB/s|A001-260618 [0a592d259424]
   - 🇬🇧GB_54|621KB/s|M003-260806 [0a6e5a6e0411]
   - 🇺🇸US_2703|1.4MB/s|M003-260806 [0a74e552f15b]
   - 🇨🇦CA_179|1.1MB/s|A004-260618 [0a77c52aecf9]
@@ -3960,6 +4011,7 @@ proxy-groups:
   - 🇳🇱NL_49|567KB/s|B007-260618 [0be7bd33865b]
   - 🇺🇸US_152|1.2MB/s|B007-260618 [0bfad75a3202]
   - 🇺🇸US_1751|955KB/s|M003-260806 [0bfbd83f7b70]
+  - 🇫🇷FR_133|576KB/s|M003-260806 [0c217787e4d9]
   - 🇨🇦CA_118|1.1MB/s|A004-260618 [0c3d328a17a7]
   - 🇬🇧GB_18|540KB/s|A001-260618 [0c63e01e7dad]
   - 🇺🇸US_1180|1.1MB/s|A004-260618 [0c97a4e7ff56]
@@ -3993,6 +4045,8 @@ proxy-groups:
   - 🇺🇸US_2932|862KB/s|M003-260806 [10d5a0d5470c]
   - 🇺🇸US_2058|2.9MB/s|M003-260806 [10da927a4e7a]
   - 🇺🇸US_1547|775KB/s|A004-260618 [10ef2276eb32]
+  - 🇺🇸US_320|1.4MB/s|A004-260618 [1104dfa52daa]
+  - 🇺🇸US_2012|1.1MB/s|M003-260806 [1121344c9b5e]
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
